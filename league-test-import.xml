@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<league version="2.1">
+ <settings><startingElo>1000</startingElo><kFactor>32</kFactor></settings>
+ <players>
+<player id="p1"><name>Astartes</name><army>Space Marines|Blood Angels</army><mainArmy>Space Marines</mainArmy><initialMainArmy>Space Marines</initialMainArmy><achievements></achievements></player>
+<player id="p2"><name>Hive Mind</name><army>Tyranids</army><mainArmy>Tyranids</mainArmy><initialMainArmy>Tyranids</initialMainArmy><achievements></achievements></player>
+<player id="p3"><name>Ork Boss</name><army>Orks|Death Guard</army><mainArmy>Orks</mainArmy><initialMainArmy>Orks</initialMainArmy><achievements></achievements></player>
+<player id="p4"><name>Necron Lord</name><army>Necrons</army><mainArmy>Necrons</mainArmy><initialMainArmy>Necrons</initialMainArmy><achievements></achievements></player>
+<player id="p5"><name>Eldar Seer</name><army>Aeldari|Drukhari</army><mainArmy>Aeldari</mainArmy><initialMainArmy>Aeldari</initialMainArmy><achievements></achievements></player>
+<player id="p6"><name>Chaos Champion</name><army>Chaos Space Marines|World Eaters</army><mainArmy>Chaos Space Marines</mainArmy><initialMainArmy>Chaos Space Marines</initialMainArmy><achievements></achievements></player>
+ </players>
+ <matches>
+<match id="m1" created="1790856000000"><player1>p1</player1><player2>p2</player2><army1>Space Marines</army1><army2>Tyranids</army2><score1>82</score1><score2>61</score2><note>Take and Hold</note></match>
+<match id="m2" created="1790942400000"><player1>p3</player1><player2>p4</player2><army1>Orks</army1><army2>Necrons</army2><score1>70</score1><score2>70</score2><note>Supply Drop</note></match>
+<match id="m3" created="1791028800000"><player1>p5</player1><player2>p6</player2><army1>Aeldari</army1><army2>Chaos Space Marines</army2><score1>55</score1><score2>91</score2><note>Sites of Power</note></match>
+<match id="m4" created="1791115200000"><player1>p1</player1><player2>p3</player2><army1>Blood Angels</army1><army2>Orks</army2><score1>93</score1><score2>42</score2><note>Take and Hold</note></match>
+<match id="m5" created="1791201600000"><player1>p2</player1><player2>p5</player2><army1>Tyranids</army1><army2>Drukhari</army2><score1>88</score1><score2>79</score2><note>Scorched Earth</note></match>
+<match id="m6" created="1791288000000"><player1>p4</player1><player2>p6</player2><army1>Necrons</army1><army2>World Eaters</army2><score1>67</score1><score2>75</score2><note>The Ritual</note></match>
+<match id="m7" created="1791374400000"><player1>p1</player1><player2>p4</player2><army1>Space Marines</army1><army2>Necrons</army2><score1>76</score1><score2>68</score2><note>Terraform</note></match>
+<match id="m8" created="1791460800000"><player1>p2</player1><player2>p3</player2><army1>Tyranids</army1><army2>Death Guard</army2><score1>40</score1><score2>86</score2><note>Take and Hold</note></match>
+<match id="m9" created="1791547200000"><player1>p5</player1><player2>p1</player2><army1>Aeldari</army1><army2>Space Marines</army2><score1>65</score1><score2>90</score2><note>Sites of Power</note></match>
+<match id="m10" created="1791633600000"><player1>p6</player1><player2>p2</player2><army1>Chaos Space Marines</army1><army2>Tyranids</army2><score1>100</score1><score2>22</score2><note>Scorched Earth</note></match>
+<match id="m11" created="1791720000000"><player1>p3</player1><player2>p5</player2><army1>Orks</army1><army2>Aeldari</army2><score1>79</score1><score2>83</score2><note>The Ritual</note></match>
+<match id="m12" created="1791806400000"><player1>p4</player1><player2>p1</player2><army1>Necrons</army1><army2>Blood Angels</army2><score1>71</score1><score2>64</score2><note>Take and Hold</note></match>
+<match id="m13" created="1791892800000"><player1>p2</player1><player2>p6</player2><army1>Tyranids</army1><army2>World Eaters</army2><score1>72</score1><score2>60</score2><note>Terraform</note></match>
+<match id="m14" created="1791979200000"><player1>p1</player1><player2>p5</player2><army1>Space Marines</army1><army2>Drukhari</army2><score1>94</score1><score2>58</score2><note>Sites of Power</note></match>
+<match id="m15" created="1792065600000"><player1>p3</player1><player2>p6</player2><army1>Death Guard</army1><army2>Chaos Space Marines</army2><score1>85</score1><score2>73</score2><note>The Ritual</note></match>
+<match id="m16" created="1792152000000"><player1>p4</player1><player2>p2</player2><army1>Necrons</army1><army2>Tyranids</army2><score1>49</score1><score2>81</score2><note>Take and Hold</note></match>
+<match id="m17" created="1792238400000"><player1>p5</player1><player2>p3</player2><army1>Aeldari</army1><army2>Orks</army2><score1>92</score1><score2>87</score2><note>Scorched Earth</note></match>
+<match id="m18" created="1792324800000"><player1>p6</player1><player2>p1</player2><army1>World Eaters</army1><army2>Blood Angels</army2><score1>61</score1><score2>77</score2><note>Terraform</note></match>
+<match id="m19" created="1792411200000"><player1>p2</player1><player2>p4</player2><army1>Tyranids</army1><army2>Necrons</army2><score1>99</score1><score2>34</score2><note>Take and Hold</note></match>
+<match id="m20" created="1792497600000"><player1>p1</player1><player2>p6</player2><army1>Space Marines</army1><army2>Chaos Space Marines</army2><score1>80</score1><score2>66</score2><note>The Ritual</note></match>
+<match id="m21" created="1792584000000"><player1>p3</player1><player2>p2</player2><army1>Orks</army1><army2>Tyranids</army2><score1>91</score1><score2>51</score2><note>Scorched Earth</note></match>
+<match id="m22" created="1792670400000"><player1>p5</player1><player2>p4</player2><army1>Drukhari</army1><army2>Necrons</army2><score1>68</score1><score2>69</score2><note>Sites of Power</note></match>
+<match id="m23" created="1792756800000"><player1>p6</player1><player2>p3</player2><army1>Chaos Space Marines</army1><army2>Death Guard</army2><score1>74</score1><score2>95</score2><note>Take and Hold</note></match>
+<match id="m24" created="1792843200000"><player1>p1</player1><player2>p2</player2><army1>Blood Angels</army1><army2>Tyranids</army2><score1>57</score1><score2>84</score2><note>Terraform</note></match>
+<match id="m25" created="1792929600000"><player1>p4</player1><player2>p5</player2><army1>Necrons</army1><army2>Aeldari</army2><score1>88</score1><score2>45</score2><note>The Ritual</note></match>
+<match id="m26" created="1793016000000"><player1>p6</player1><player2>p1</player2><army1>World Eaters</army1><army2>Space Marines</army2><score1>90</score1><score2>72</score2><note>Scorched Earth</note></match>
+<match id="m27" created="1793102400000"><player1>p3</player1><player2>p4</player2><army1>Orks</army1><army2>Necrons</army2><score1>64</score1><score2>80</score2><note>Sites of Power</note></match>
+<match id="m28" created="1793188800000"><player1>p2</player1><player2>p5</player2><army1>Tyranids</army1><army2>Aeldari</army2><score1>76</score1><score2>75</score2><note>Take and Hold</note></match>
+ </matches>
+</league>
